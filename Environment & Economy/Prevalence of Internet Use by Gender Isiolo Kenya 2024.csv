@@ -1,0 +1,11 @@
+Source:,"Communications Authority of Kenya, 2024",,,
+Link:,https://www.ca.go.ke/sites/default/files/2024-12/Analytical%20Report%20on%20Uptake%20of%20ICTs%20Using%202022%20Kenya%20Demographic%20and%20Health%20Survey.pdf,,,
+,,,,
+"This dataset contains information on the prevalence of internet use by gender in Isiolo County, Kenya 2022.",,,,
+,,,,
+County,Sex,Indicator,Percentage (%),Sample
+Isiolo,Women,Ever used internet,35.5,137
+Isiolo,Women,Used internet in previous 12 months,31.9,137
+Isiolo,Men,Used in previous 12 months,52.2,168
+Isiolo,Men,Never used,42.6,168
+Isiolo,Men,"Used previously, but not in preceding 12 months",5.2,168
