@@ -1,0 +1,271 @@
+Source:,"TikTok, 2026",,,,,,,,
+Link:,https://www.tiktok.com/safety/en/transparency/cg-report,,,,,,,,
+,,,,,,,,,
+This dataset contains information on TikTok enforcement of community guideleines data/video removals of Kenyan videos from Q4 2025 to Q1 2026.,,,,,,,,,
+,,,,,,,,,
+Metric,Period type,Period,Policy type,Issue,Task type,Task,Location,Market,Result
+Proactive removal rate,Quarterly,Jan-Mar 2026,All,All,All,All,Market,Kenya,0.997
+Videos restored,Quarterly,Jan-Mar 2026,All,All,All,All,Market,Kenya,47025
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,All,All,All,All,Market,Kenya,0.963
+Video: Removal rate of published,Quarterly,Jan-Mar 2026,All,All,All,All,Market,Kenya,0.003
+Total videos removed,Quarterly,Jan-Mar 2026,All,All,All,All,Market,Kenya,884591
+Total videos removed,Quarterly,Jan-Mar 2026,All,All,Share of total removals,0 views,Market,Kenya,0.831
+Total videos removed,Quarterly,Jan-Mar 2026,All,All,Share of total removals,1-10 views,Market,Kenya,0.003
+Total videos removed,Quarterly,Jan-Mar 2026,All,All,Share of total removals,11-100 views,Market,Kenya,0.129
+Total videos removed,Quarterly,Jan-Mar 2026,All,All,Share of total removals,"101-1,000 views",Market,Kenya,0.026
+Total videos removed,Quarterly,Jan-Mar 2026,All,All,Share of total removals,"1,001-10,000 views",Market,Kenya,0.008
+Total videos removed,Quarterly,Jan-Mar 2026,All,All,Share of total removals,"10,001-100,000 views",Market,Kenya,0.002
+Total videos removed,Quarterly,Jan-Mar 2026,All,All,Share of total removals,"100,001-1,000,000 views",Market,Kenya,0.003
+Total videos removed,Quarterly,Jan-Mar 2026,All,All,Share of total removals,">1,000,000 views",Market,Kenya,0
+Total videos removed,Quarterly,Jan-Mar 2026,All,All,task_type,AI Moderation,Market,Kenya,148484
+Total videos removed,Quarterly,Jan-Mar 2026,All,All,task_type,Automation,Market,Kenya,726842
+Percentage of user reports actioned,Quarterly,Jan-Mar 2026,All,All,Turn around time,Between 2 and 8 hours,Market,Kenya,0.018
+Percentage of user reports actioned,Quarterly,Jan-Mar 2026,All,All,Turn around time,Between 8 and 24 hours,Market,Kenya,0.04
+Percentage of user reports actioned,Quarterly,Jan-Mar 2026,All,All,Turn around time,Less than 2 hours,Market,Kenya,0.938
+Percentage of user reports actioned,Quarterly,Jan-Mar 2026,All,All,Turn around time,More than 24 hours,Market,Kenya,0.003
+Removal rate before any views,Quarterly,Jan-Mar 2026,Policy,Integrity and Authenticity,All,All,Market,Kenya,0.857
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,Policy,Integrity and Authenticity,All,All,Market,Kenya,0.919
+Proactive removal rate,Quarterly,Jan-Mar 2026,Policy,Integrity and Authenticity,All,All,Market,Kenya,0.997
+Category share,Quarterly,Jan-Mar 2026,Policy,Integrity and Authenticity,All,All,Market,Kenya,0.036
+Category share,Quarterly,Jan-Mar 2026,Policy,Mental and Behavioral Health,All,All,Market,Kenya,0.223
+Removal rate before any views,Quarterly,Jan-Mar 2026,Policy,Mental and Behavioral Health,All,All,Market,Kenya,0.825
+Proactive removal rate,Quarterly,Jan-Mar 2026,Policy,Mental and Behavioral Health,All,All,Market,Kenya,0.999
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,Policy,Mental and Behavioral Health,All,All,Market,Kenya,0.97
+Proactive removal rate,Quarterly,Jan-Mar 2026,Policy,Privacy and Security,All,All,Market,Kenya,0.993
+Category share,Quarterly,Jan-Mar 2026,Policy,Privacy and Security,All,All,Market,Kenya,0.013
+Removal rate before any views,Quarterly,Jan-Mar 2026,Policy,Privacy and Security,All,All,Market,Kenya,0.833
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,Policy,Privacy and Security,All,All,Market,Kenya,0.809
+Proactive removal rate,Quarterly,Jan-Mar 2026,Policy,"Regulated Goods, Services, and Commercial Activities",All,All,Market,Kenya,0.997
+Category share,Quarterly,Jan-Mar 2026,Policy,"Regulated Goods, Services, and Commercial Activities",All,All,Market,Kenya,0.244
+Removal rate before any views,Quarterly,Jan-Mar 2026,Policy,"Regulated Goods, Services, and Commercial Activities",All,All,Market,Kenya,0.8
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,Policy,"Regulated Goods, Services, and Commercial Activities",All,All,Market,Kenya,0.961
+Proactive removal rate,Quarterly,Jan-Mar 2026,Policy,Safety and Civility,All,All,Market,Kenya,0.991
+Removal rate before any views,Quarterly,Jan-Mar 2026,Policy,Safety and Civility,All,All,Market,Kenya,0.858
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,Policy,Safety and Civility,All,All,Market,Kenya,0.946
+Category share,Quarterly,Jan-Mar 2026,Policy,Safety and Civility,All,All,Market,Kenya,0.051
+Category share,Quarterly,Jan-Mar 2026,Policy,Sensitive and Mature Themes,All,All,Market,Kenya,0.344
+Proactive removal rate,Quarterly,Jan-Mar 2026,Policy,Sensitive and Mature Themes,All,All,Market,Kenya,0.998
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,Policy,Sensitive and Mature Themes,All,All,Market,Kenya,0.976
+Removal rate before any views,Quarterly,Jan-Mar 2026,Policy,Sensitive and Mature Themes,All,All,Market,Kenya,0.849
+Proactive removal rate,Quarterly,Jan-Mar 2026,Policy,Youth Safety and Well-Being,All,All,Market,Kenya,0.999
+Removal rate before any views,Quarterly,Jan-Mar 2026,Policy,Youth Safety and Well-Being,All,All,Market,Kenya,0.954
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,Policy,Youth Safety and Well-Being,All,All,Market,Kenya,0.985
+Category share,Quarterly,Jan-Mar 2026,Policy,Youth Safety and Well-Being,All,All,Market,Kenya,0.089
+Removal rate before any views,Quarterly,Jan-Mar 2026,Sub-policy,Integrity and Authenticity - Civic and Election Integrity,All,All,Market,Kenya,0.9
+Proactive removal rate,Quarterly,Jan-Mar 2026,Sub-policy,Integrity and Authenticity - Civic and Election Integrity,All,All,Market,Kenya,1
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,Sub-policy,Integrity and Authenticity - Civic and Election Integrity,All,All,Market,Kenya,0.924
+Category share,Quarterly,Jan-Mar 2026,Sub-policy,Integrity and Authenticity - Civic and Election Integrity,All,All,Market,Kenya,0.017
+Removal rate before any views,Quarterly,Jan-Mar 2026,Sub-policy,Integrity and Authenticity - Deceptive Behaviors and Fake Engagement,All,All,Market,Kenya,0.468
+Category share,Quarterly,Jan-Mar 2026,Sub-policy,Integrity and Authenticity - Deceptive Behaviors and Fake Engagement,All,All,Market,Kenya,0.007
+Proactive removal rate,Quarterly,Jan-Mar 2026,Sub-policy,Integrity and Authenticity - Deceptive Behaviors and Fake Engagement,All,All,Market,Kenya,0.933
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,Sub-policy,Integrity and Authenticity - Deceptive Behaviors and Fake Engagement,All,All,Market,Kenya,0.768
+Removal rate before any views,Quarterly,Jan-Mar 2026,Sub-policy,Integrity and Authenticity - Edited Media and AI-Generated Content (AIGC),All,All,Market,Kenya,0.862
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,Sub-policy,Integrity and Authenticity - Edited Media and AI-Generated Content (AIGC),All,All,Market,Kenya,0.903
+Category share,Quarterly,Jan-Mar 2026,Sub-policy,Integrity and Authenticity - Edited Media and AI-Generated Content (AIGC),All,All,Market,Kenya,0.39
+Proactive removal rate,Quarterly,Jan-Mar 2026,Sub-policy,Integrity and Authenticity - Edited Media and AI-Generated Content (AIGC),All,All,Market,Kenya,0.998
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,Sub-policy,Misinformation,All,All,Market,Kenya,0.938
+Category share,Quarterly,Jan-Mar 2026,Sub-policy,Misinformation,All,All,Market,Kenya,0.585
+Proactive removal rate,Quarterly,Jan-Mar 2026,Sub-policy,Misinformation,All,All,Market,Kenya,0.998
+Removal rate before any views,Quarterly,Jan-Mar 2026,Sub-policy,Misinformation,All,All,Market,Kenya,0.87
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,Sub-policy,Mental and Behavioral Health - Dangerous Activity and Challenges,All,All,Market,Kenya,0.97
+Proactive removal rate,Quarterly,Jan-Mar 2026,Sub-policy,Mental and Behavioral Health - Dangerous Activity and Challenges,All,All,Market,Kenya,0.999
+Removal rate before any views,Quarterly,Jan-Mar 2026,Sub-policy,Mental and Behavioral Health - Dangerous Activity and Challenges,All,All,Market,Kenya,0.822
+Category share,Quarterly,Jan-Mar 2026,Sub-policy,Mental and Behavioral Health - Dangerous Activity and Challenges,All,All,Market,Kenya,0.959
+Category share,Quarterly,Jan-Mar 2026,Sub-policy,"Mental and Behavioral Health - Disordered Eating, Risky Weight Management, and Body Image",All,All,Market,Kenya,0.012
+Removal rate before any views,Quarterly,Jan-Mar 2026,Sub-policy,"Mental and Behavioral Health - Disordered Eating, Risky Weight Management, and Body Image",All,All,Market,Kenya,0.975
+Proactive removal rate,Quarterly,Jan-Mar 2026,Sub-policy,"Mental and Behavioral Health - Disordered Eating, Risky Weight Management, and Body Image",All,All,Market,Kenya,0.996
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,Sub-policy,"Mental and Behavioral Health - Disordered Eating, Risky Weight Management, and Body Image",All,All,Market,Kenya,0.944
+Proactive removal rate,Quarterly,Jan-Mar 2026,Sub-policy,Mental and Behavioral Health - Suicide and Self-Harm,All,All,Market,Kenya,0.996
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,Sub-policy,Mental and Behavioral Health - Suicide and Self-Harm,All,All,Market,Kenya,0.975
+Category share,Quarterly,Jan-Mar 2026,Sub-policy,Mental and Behavioral Health - Suicide and Self-Harm,All,All,Market,Kenya,0.029
+Removal rate before any views,Quarterly,Jan-Mar 2026,Sub-policy,Mental and Behavioral Health - Suicide and Self-Harm,All,All,Market,Kenya,0.876
+Removal rate before any views,Quarterly,Jan-Mar 2026,Sub-policy,Privacy and Security - Personal Information,All,All,Market,Kenya,0.833
+Proactive removal rate,Quarterly,Jan-Mar 2026,Sub-policy,Privacy and Security - Personal Information,All,All,Market,Kenya,0.993
+Category share,Quarterly,Jan-Mar 2026,Sub-policy,Privacy and Security - Personal Information,All,All,Market,Kenya,1
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,Sub-policy,Privacy and Security - Personal Information,All,All,Market,Kenya,0.809
+Removal rate before any views,Quarterly,Jan-Mar 2026,Sub-policy,"Regulated Goods, Services, and Commercial Activities - Frauds and Scams",All,All,Market,Kenya,0.721
+Category share,Quarterly,Jan-Mar 2026,Sub-policy,"Regulated Goods, Services, and Commercial Activities - Frauds and Scams",All,All,Market,Kenya,0.351
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,Sub-policy,"Regulated Goods, Services, and Commercial Activities - Frauds and Scams",All,All,Market,Kenya,0.942
+Proactive removal rate,Quarterly,Jan-Mar 2026,Sub-policy,"Regulated Goods, Services, and Commercial Activities - Frauds and Scams",All,All,Market,Kenya,0.994
+Category share,Quarterly,Jan-Mar 2026,Sub-policy,"Regulated Goods, Services, and Commercial Activities - Regulated Goods and Services",All,All,Market,Kenya,0.649
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,Sub-policy,"Regulated Goods, Services, and Commercial Activities - Regulated Goods and Services",All,All,Market,Kenya,0.971
+Proactive removal rate,Quarterly,Jan-Mar 2026,Sub-policy,"Regulated Goods, Services, and Commercial Activities - Regulated Goods and Services",All,All,Market,Kenya,0.999
+Removal rate before any views,Quarterly,Jan-Mar 2026,Sub-policy,"Regulated Goods, Services, and Commercial Activities - Regulated Goods and Services",All,All,Market,Kenya,0.848
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,Sub-policy,Safety and Civility - Adult Sexual Abuse,All,All,Market,Kenya,0.973
+Proactive removal rate,Quarterly,Jan-Mar 2026,Sub-policy,Safety and Civility - Adult Sexual Abuse,All,All,Market,Kenya,0.995
+Removal rate before any views,Quarterly,Jan-Mar 2026,Sub-policy,Safety and Civility - Adult Sexual Abuse,All,All,Market,Kenya,0.918
+Category share,Quarterly,Jan-Mar 2026,Sub-policy,Safety and Civility - Adult Sexual Abuse,All,All,Market,Kenya,0.464
+Removal rate before any views,Quarterly,Jan-Mar 2026,Sub-policy,Safety and Civility - Harassment and Bullying,All,All,Market,Kenya,0.865
+Category share,Quarterly,Jan-Mar 2026,Sub-policy,Safety and Civility - Harassment and Bullying,All,All,Market,Kenya,0.138
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,Sub-policy,Safety and Civility - Harassment and Bullying,All,All,Market,Kenya,0.968
+Proactive removal rate,Quarterly,Jan-Mar 2026,Sub-policy,Safety and Civility - Harassment and Bullying,All,All,Market,Kenya,0.985
+Removal rate before any views,Quarterly,Jan-Mar 2026,Sub-policy,Safety and Civility - Hate Speech and Hateful Behavior,All,All,Market,Kenya,0.892
+Proactive removal rate,Quarterly,Jan-Mar 2026,Sub-policy,Safety and Civility - Hate Speech and Hateful Behavior,All,All,Market,Kenya,0.991
+Category share,Quarterly,Jan-Mar 2026,Sub-policy,Safety and Civility - Hate Speech and Hateful Behavior,All,All,Market,Kenya,0.096
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,Sub-policy,Safety and Civility - Hate Speech and Hateful Behavior,All,All,Market,Kenya,0.963
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,Sub-policy,Safety and Civility - Human Trafficking and Smuggling,All,All,Market,Kenya,0.924
+Proactive removal rate,Quarterly,Jan-Mar 2026,Sub-policy,Safety and Civility - Human Trafficking and Smuggling,All,All,Market,Kenya,0.966
+Category share,Quarterly,Jan-Mar 2026,Sub-policy,Safety and Civility - Human Trafficking and Smuggling,All,All,Market,Kenya,0.062
+Removal rate before any views,Quarterly,Jan-Mar 2026,Sub-policy,Safety and Civility - Human Trafficking and Smuggling,All,All,Market,Kenya,0.354
+Category share,Quarterly,Jan-Mar 2026,Sub-policy,Safety and Civility - Violent and Criminal Behavior,All,All,Market,Kenya,0.023
+Proactive removal rate,Quarterly,Jan-Mar 2026,Sub-policy,Safety and Civility - Violent and Criminal Behavior,All,All,Market,Kenya,0.989
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,Sub-policy,Safety and Civility - Violent and Criminal Behavior,All,All,Market,Kenya,0.951
+Removal rate before any views,Quarterly,Jan-Mar 2026,Sub-policy,Safety and Civility - Violent and Criminal Behavior,All,All,Market,Kenya,0.908
+Category share,Quarterly,Jan-Mar 2026,Sub-policy,Safety and Civility - Violent and Hateful Organizations and Individuals,All,All,Market,Kenya,0.217
+Proactive removal rate,Quarterly,Jan-Mar 2026,Sub-policy,Safety and Civility - Violent and Hateful Organizations and Individuals,All,All,Market,Kenya,0.995
+Removal rate before any views,Quarterly,Jan-Mar 2026,Sub-policy,Safety and Civility - Violent and Hateful Organizations and Individuals,All,All,Market,Kenya,0.856
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,Sub-policy,Safety and Civility - Violent and Hateful Organizations and Individuals,All,All,Market,Kenya,0.875
+Removal rate before any views,Quarterly,Jan-Mar 2026,Sub-policy,Sensitive and Mature Themes - Animal Abuse,All,All,Market,Kenya,0.788
+Category share,Quarterly,Jan-Mar 2026,Sub-policy,Sensitive and Mature Themes - Animal Abuse,All,All,Market,Kenya,0.078
+Proactive removal rate,Quarterly,Jan-Mar 2026,Sub-policy,Sensitive and Mature Themes - Animal Abuse,All,All,Market,Kenya,0.998
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,Sub-policy,Sensitive and Mature Themes - Animal Abuse,All,All,Market,Kenya,0.971
+Category share,Quarterly,Jan-Mar 2026,Sub-policy,Sensitive and Mature Themes - Body Exposure and Sexualized Behaviors,All,All,Market,Kenya,0.777
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,Sub-policy,Sensitive and Mature Themes - Body Exposure and Sexualized Behaviors,All,All,Market,Kenya,0.975
+Removal rate before any views,Quarterly,Jan-Mar 2026,Sub-policy,Sensitive and Mature Themes - Body Exposure and Sexualized Behaviors,All,All,Market,Kenya,0.849
+Proactive removal rate,Quarterly,Jan-Mar 2026,Sub-policy,Sensitive and Mature Themes - Body Exposure and Sexualized Behaviors,All,All,Market,Kenya,0.998
+Removal rate before any views,Quarterly,Jan-Mar 2026,Sub-policy,Sensitive and Mature Themes - Shocking and Graphic Content,All,All,Market,Kenya,0.895
+Category share,Quarterly,Jan-Mar 2026,Sub-policy,Sensitive and Mature Themes - Shocking and Graphic Content,All,All,Market,Kenya,0.144
+Proactive removal rate,Quarterly,Jan-Mar 2026,Sub-policy,Sensitive and Mature Themes - Shocking and Graphic Content,All,All,Market,Kenya,0.999
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,Sub-policy,Sensitive and Mature Themes - Shocking and Graphic Content,All,All,Market,Kenya,0.982
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,Sub-policy,Youth Safety and Well-Being - Minimum Age Requirement,All,All,Market,Kenya,0.999
+Category share,Quarterly,Jan-Mar 2026,Sub-policy,Youth Safety and Well-Being - Minimum Age Requirement,All,All,Market,Kenya,0.163
+Proactive removal rate,Quarterly,Jan-Mar 2026,Sub-policy,Youth Safety and Well-Being - Minimum Age Requirement,All,All,Market,Kenya,0.999
+Removal rate before any views,Quarterly,Jan-Mar 2026,Sub-policy,Youth Safety and Well-Being - Minimum Age Requirement,All,All,Market,Kenya,1
+Category share,Quarterly,Jan-Mar 2026,Sub-policy,Youth Safety and Well-Being - Youth Sexual and Physical Abuse,All,All,Market,Kenya,0.837
+Removal rate before any views,Quarterly,Jan-Mar 2026,Sub-policy,Youth Safety and Well-Being - Youth Sexual and Physical Abuse,All,All,Market,Kenya,0.946
+Removal rate within 24 hours,Quarterly,Jan-Mar 2026,Sub-policy,Youth Safety and Well-Being - Youth Sexual and Physical Abuse,All,All,Market,Kenya,0.982
+Proactive removal rate,Quarterly,Jan-Mar 2026,Sub-policy,Youth Safety and Well-Being - Youth Sexual and Physical Abuse,All,All,Market,Kenya,0.999
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,All,All,All,All,Market,Kenya,0.948
+Proactive removal rate,Quarterly,Oct-Dec 2025,All,All,All,All,Market,Kenya,0.996
+Video: Removal rate of published,Quarterly,Oct-Dec 2025,All,All,All,All,Market,Kenya,0.003
+Total videos removed,Quarterly,Oct-Dec 2025,All,All,All,All,Market,Kenya,820552
+Videos restored,Quarterly,Oct-Dec 2025,All,All,All,All,Market,Kenya,40262
+Total videos removed,Quarterly,Oct-Dec 2025,All,All,Share of total removals,0 views,Market,Kenya,0.891
+Total videos removed,Quarterly,Oct-Dec 2025,All,All,Share of total removals,1-10 views,Market,Kenya,0.002
+Total videos removed,Quarterly,Oct-Dec 2025,All,All,Share of total removals,11-100 views,Market,Kenya,0.068
+Total videos removed,Quarterly,Oct-Dec 2025,All,All,Share of total removals,"101-1,000 views",Market,Kenya,0.026
+Total videos removed,Quarterly,Oct-Dec 2025,All,All,Share of total removals,"1,001-10,000 views",Market,Kenya,0.008
+Total videos removed,Quarterly,Oct-Dec 2025,All,All,Share of total removals,"10,001-100,000 views",Market,Kenya,0.003
+Total videos removed,Quarterly,Oct-Dec 2025,All,All,Share of total removals,"100,001-1,000,000 views",Market,Kenya,0.002
+Total videos removed,Quarterly,Oct-Dec 2025,All,All,Share of total removals,">1,000,000 views",Market,Kenya,0
+Total videos removed,Quarterly,Oct-Dec 2025,All,All,task_type,Automation,Market,Kenya,732459
+Percentage of user reports actioned,Quarterly,Oct-Dec 2025,All,All,Turn around time,Between 2 and 8 hours,Market,Kenya,0.05
+Percentage of user reports actioned,Quarterly,Oct-Dec 2025,All,All,Turn around time,Between 8 and 24 hours,Market,Kenya,0.075
+Percentage of user reports actioned,Quarterly,Oct-Dec 2025,All,All,Turn around time,Less than 2 hours,Market,Kenya,0.872
+Percentage of user reports actioned,Quarterly,Oct-Dec 2025,All,All,Turn around time,More than 24 hours,Market,Kenya,0.003
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Policy,Integrity and Authenticity,All,All,Market,Kenya,0.863
+Proactive removal rate,Quarterly,Oct-Dec 2025,Policy,Integrity and Authenticity,All,All,Market,Kenya,0.997
+Removal rate before any views,Quarterly,Oct-Dec 2025,Policy,Integrity and Authenticity,All,All,Market,Kenya,0.865
+Category share,Quarterly,Oct-Dec 2025,Policy,Integrity and Authenticity,All,All,Market,Kenya,0.061
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Policy,Mental and Behavioral Health,All,All,Market,Kenya,0.95
+Category share,Quarterly,Oct-Dec 2025,Policy,Mental and Behavioral Health,All,All,Market,Kenya,0.177
+Removal rate before any views,Quarterly,Oct-Dec 2025,Policy,Mental and Behavioral Health,All,All,Market,Kenya,0.895
+Proactive removal rate,Quarterly,Oct-Dec 2025,Policy,Mental and Behavioral Health,All,All,Market,Kenya,0.998
+Removal rate before any views,Quarterly,Oct-Dec 2025,Policy,Privacy and Security,All,All,Market,Kenya,0.943
+Category share,Quarterly,Oct-Dec 2025,Policy,Privacy and Security,All,All,Market,Kenya,0.011
+Proactive removal rate,Quarterly,Oct-Dec 2025,Policy,Privacy and Security,All,All,Market,Kenya,0.998
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Policy,Privacy and Security,All,All,Market,Kenya,0.994
+Category share,Quarterly,Oct-Dec 2025,Policy,"Regulated Goods, Services, and Commercial Activities",All,All,Market,Kenya,0.271
+Proactive removal rate,Quarterly,Oct-Dec 2025,Policy,"Regulated Goods, Services, and Commercial Activities",All,All,Market,Kenya,0.996
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Policy,"Regulated Goods, Services, and Commercial Activities",All,All,Market,Kenya,0.951
+Removal rate before any views,Quarterly,Oct-Dec 2025,Policy,"Regulated Goods, Services, and Commercial Activities",All,All,Market,Kenya,0.858
+Category share,Quarterly,Oct-Dec 2025,Policy,Safety and Civility,All,All,Market,Kenya,0.046
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Policy,Safety and Civility,All,All,Market,Kenya,0.881
+Removal rate before any views,Quarterly,Oct-Dec 2025,Policy,Safety and Civility,All,All,Market,Kenya,0.691
+Proactive removal rate,Quarterly,Oct-Dec 2025,Policy,Safety and Civility,All,All,Market,Kenya,0.971
+Proactive removal rate,Quarterly,Oct-Dec 2025,Policy,Sensitive and Mature Themes,All,All,Market,Kenya,0.996
+Category share,Quarterly,Oct-Dec 2025,Policy,Sensitive and Mature Themes,All,All,Market,Kenya,0.312
+Removal rate before any views,Quarterly,Oct-Dec 2025,Policy,Sensitive and Mature Themes,All,All,Market,Kenya,0.851
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Policy,Sensitive and Mature Themes,All,All,Market,Kenya,0.956
+Proactive removal rate,Quarterly,Oct-Dec 2025,Policy,Youth Safety and Well-Being,All,All,Market,Kenya,0.998
+Removal rate before any views,Quarterly,Oct-Dec 2025,Policy,Youth Safety and Well-Being,All,All,Market,Kenya,0.947
+Category share,Quarterly,Oct-Dec 2025,Policy,Youth Safety and Well-Being,All,All,Market,Kenya,0.121
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Policy,Youth Safety and Well-Being,All,All,Market,Kenya,0.983
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Sub-policy,Integrity and Authenticity - Civic and Election Integrity,All,All,Market,Kenya,0.981
+Category share,Quarterly,Oct-Dec 2025,Sub-policy,Integrity and Authenticity - Civic and Election Integrity,All,All,Market,Kenya,0.014
+Proactive removal rate,Quarterly,Oct-Dec 2025,Sub-policy,Integrity and Authenticity - Civic and Election Integrity,All,All,Market,Kenya,0.995
+Removal rate before any views,Quarterly,Oct-Dec 2025,Sub-policy,Integrity and Authenticity - Civic and Election Integrity,All,All,Market,Kenya,0.971
+Removal rate before any views,Quarterly,Oct-Dec 2025,Sub-policy,Integrity and Authenticity - Deceptive Behaviors and Fake Engagement,All,All,Market,Kenya,0.823
+Proactive removal rate,Quarterly,Oct-Dec 2025,Sub-policy,Integrity and Authenticity - Deceptive Behaviors and Fake Engagement,All,All,Market,Kenya,0.967
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Sub-policy,Integrity and Authenticity - Deceptive Behaviors and Fake Engagement,All,All,Market,Kenya,0.882
+Category share,Quarterly,Oct-Dec 2025,Sub-policy,Integrity and Authenticity - Deceptive Behaviors and Fake Engagement,All,All,Market,Kenya,0.011
+Removal rate before any views,Quarterly,Oct-Dec 2025,Sub-policy,Integrity and Authenticity - Edited Media and AI-Generated Content (AIGC),All,All,Market,Kenya,0.947
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Sub-policy,Integrity and Authenticity - Edited Media and AI-Generated Content (AIGC),All,All,Market,Kenya,0.947
+Category share,Quarterly,Oct-Dec 2025,Sub-policy,Integrity and Authenticity - Edited Media and AI-Generated Content (AIGC),All,All,Market,Kenya,0.338
+Proactive removal rate,Quarterly,Oct-Dec 2025,Sub-policy,Integrity and Authenticity - Edited Media and AI-Generated Content (AIGC),All,All,Market,Kenya,0.997
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Sub-policy,Misinformation,All,All,Market,Kenya,0.815
+Category share,Quarterly,Oct-Dec 2025,Sub-policy,Misinformation,All,All,Market,Kenya,0.637
+Proactive removal rate,Quarterly,Oct-Dec 2025,Sub-policy,Misinformation,All,All,Market,Kenya,0.997
+Removal rate before any views,Quarterly,Oct-Dec 2025,Sub-policy,Misinformation,All,All,Market,Kenya,0.82
+Removal rate before any views,Quarterly,Oct-Dec 2025,Sub-policy,Mental and Behavioral Health - Dangerous Activity and Challenges,All,All,Market,Kenya,0.906
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Sub-policy,Mental and Behavioral Health - Dangerous Activity and Challenges,All,All,Market,Kenya,0.958
+Proactive removal rate,Quarterly,Oct-Dec 2025,Sub-policy,Mental and Behavioral Health - Dangerous Activity and Challenges,All,All,Market,Kenya,0.998
+Category share,Quarterly,Oct-Dec 2025,Sub-policy,Mental and Behavioral Health - Dangerous Activity and Challenges,All,All,Market,Kenya,0.958
+Proactive removal rate,Quarterly,Oct-Dec 2025,Sub-policy,"Mental and Behavioral Health - Disordered Eating, Risky Weight Management, and Body Image",All,All,Market,Kenya,0.992
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Sub-policy,"Mental and Behavioral Health - Disordered Eating, Risky Weight Management, and Body Image",All,All,Market,Kenya,0.538
+Category share,Quarterly,Oct-Dec 2025,Sub-policy,"Mental and Behavioral Health - Disordered Eating, Risky Weight Management, and Body Image",All,All,Market,Kenya,0.02
+Removal rate before any views,Quarterly,Oct-Dec 2025,Sub-policy,"Mental and Behavioral Health - Disordered Eating, Risky Weight Management, and Body Image",All,All,Market,Kenya,0.534
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Sub-policy,Mental and Behavioral Health - Suicide and Self-Harm,All,All,Market,Kenya,0.903
+Category share,Quarterly,Oct-Dec 2025,Sub-policy,Mental and Behavioral Health - Suicide and Self-Harm,All,All,Market,Kenya,0.021
+Removal rate before any views,Quarterly,Oct-Dec 2025,Sub-policy,Mental and Behavioral Health - Suicide and Self-Harm,All,All,Market,Kenya,0.616
+Proactive removal rate,Quarterly,Oct-Dec 2025,Sub-policy,Mental and Behavioral Health - Suicide and Self-Harm,All,All,Market,Kenya,0.995
+Removal rate before any views,Quarterly,Oct-Dec 2025,Sub-policy,Privacy and Security - Personal Information,All,All,Market,Kenya,0.967
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Sub-policy,Privacy and Security - Personal Information,All,All,Market,Kenya,0.994
+Proactive removal rate,Quarterly,Oct-Dec 2025,Sub-policy,Privacy and Security - Personal Information,All,All,Market,Kenya,0.998
+Category share,Quarterly,Oct-Dec 2025,Sub-policy,Privacy and Security - Personal Information,All,All,Market,Kenya,1
+Proactive removal rate,Quarterly,Oct-Dec 2025,Sub-policy,"Regulated Goods, Services, and Commercial Activities - Commercial Disclosure and Paid Marketing",All,All,Market,Kenya,1
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Sub-policy,"Regulated Goods, Services, and Commercial Activities - Commercial Disclosure and Paid Marketing",All,All,Market,Kenya,1
+Category share,Quarterly,Oct-Dec 2025,Sub-policy,"Regulated Goods, Services, and Commercial Activities - Commercial Disclosure and Paid Marketing",All,All,Market,Kenya,0.001
+Removal rate before any views,Quarterly,Oct-Dec 2025,Sub-policy,"Regulated Goods, Services, and Commercial Activities - Commercial Disclosure and Paid Marketing",All,All,Market,Kenya,1
+Proactive removal rate,Quarterly,Oct-Dec 2025,Sub-policy,"Regulated Goods, Services, and Commercial Activities - Frauds and Scams",All,All,Market,Kenya,0.985
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Sub-policy,"Regulated Goods, Services, and Commercial Activities - Frauds and Scams",All,All,Market,Kenya,0.848
+Removal rate before any views,Quarterly,Oct-Dec 2025,Sub-policy,"Regulated Goods, Services, and Commercial Activities - Frauds and Scams",All,All,Market,Kenya,0.58
+Category share,Quarterly,Oct-Dec 2025,Sub-policy,"Regulated Goods, Services, and Commercial Activities - Frauds and Scams",All,All,Market,Kenya,0.153
+Proactive removal rate,Quarterly,Oct-Dec 2025,Sub-policy,"Regulated Goods, Services, and Commercial Activities - Regulated Goods and Services",All,All,Market,Kenya,0.998
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Sub-policy,"Regulated Goods, Services, and Commercial Activities - Regulated Goods and Services",All,All,Market,Kenya,0.967
+Removal rate before any views,Quarterly,Oct-Dec 2025,Sub-policy,"Regulated Goods, Services, and Commercial Activities - Regulated Goods and Services",All,All,Market,Kenya,0.899
+Category share,Quarterly,Oct-Dec 2025,Sub-policy,"Regulated Goods, Services, and Commercial Activities - Regulated Goods and Services",All,All,Market,Kenya,0.847
+Proactive removal rate,Quarterly,Oct-Dec 2025,Sub-policy,Safety and Civility - Adult Sexual Abuse,All,All,Market,Kenya,0.98
+Removal rate before any views,Quarterly,Oct-Dec 2025,Sub-policy,Safety and Civility - Adult Sexual Abuse,All,All,Market,Kenya,0.44
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Sub-policy,Safety and Civility - Adult Sexual Abuse,All,All,Market,Kenya,0.878
+Category share,Quarterly,Oct-Dec 2025,Sub-policy,Safety and Civility - Adult Sexual Abuse,All,All,Market,Kenya,0.241
+Proactive removal rate,Quarterly,Oct-Dec 2025,Sub-policy,Safety and Civility - Harassment and Bullying,All,All,Market,Kenya,0.945
+Removal rate before any views,Quarterly,Oct-Dec 2025,Sub-policy,Safety and Civility - Harassment and Bullying,All,All,Market,Kenya,0.836
+Category share,Quarterly,Oct-Dec 2025,Sub-policy,Safety and Civility - Harassment and Bullying,All,All,Market,Kenya,0.159
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Sub-policy,Safety and Civility - Harassment and Bullying,All,All,Market,Kenya,0.924
+Removal rate before any views,Quarterly,Oct-Dec 2025,Sub-policy,Safety and Civility - Hate Speech and Hateful Behavior,All,All,Market,Kenya,0.778
+Category share,Quarterly,Oct-Dec 2025,Sub-policy,Safety and Civility - Hate Speech and Hateful Behavior,All,All,Market,Kenya,0.188
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Sub-policy,Safety and Civility - Hate Speech and Hateful Behavior,All,All,Market,Kenya,0.836
+Proactive removal rate,Quarterly,Oct-Dec 2025,Sub-policy,Safety and Civility - Hate Speech and Hateful Behavior,All,All,Market,Kenya,0.94
+Proactive removal rate,Quarterly,Oct-Dec 2025,Sub-policy,Safety and Civility - Human Trafficking and Smuggling,All,All,Market,Kenya,0.971
+Removal rate before any views,Quarterly,Oct-Dec 2025,Sub-policy,Safety and Civility - Human Trafficking and Smuggling,All,All,Market,Kenya,0.401
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Sub-policy,Safety and Civility - Human Trafficking and Smuggling,All,All,Market,Kenya,0.769
+Category share,Quarterly,Oct-Dec 2025,Sub-policy,Safety and Civility - Human Trafficking and Smuggling,All,All,Market,Kenya,0.098
+Removal rate before any views,Quarterly,Oct-Dec 2025,Sub-policy,Safety and Civility - Violent and Criminal Behavior,All,All,Market,Kenya,0.564
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Sub-policy,Safety and Civility - Violent and Criminal Behavior,All,All,Market,Kenya,0.768
+Proactive removal rate,Quarterly,Oct-Dec 2025,Sub-policy,Safety and Civility - Violent and Criminal Behavior,All,All,Market,Kenya,0.982
+Category share,Quarterly,Oct-Dec 2025,Sub-policy,Safety and Civility - Violent and Criminal Behavior,All,All,Market,Kenya,0.073
+Removal rate before any views,Quarterly,Oct-Dec 2025,Sub-policy,Safety and Civility - Violent and Hateful Organizations and Individuals,All,All,Market,Kenya,0.861
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Sub-policy,Safety and Civility - Violent and Hateful Organizations and Individuals,All,All,Market,Kenya,0.943
+Category share,Quarterly,Oct-Dec 2025,Sub-policy,Safety and Civility - Violent and Hateful Organizations and Individuals,All,All,Market,Kenya,0.241
+Proactive removal rate,Quarterly,Oct-Dec 2025,Sub-policy,Safety and Civility - Violent and Hateful Organizations and Individuals,All,All,Market,Kenya,0.993
+Category share,Quarterly,Oct-Dec 2025,Sub-policy,Sensitive and Mature Themes - Animal Abuse,All,All,Market,Kenya,0.094
+Removal rate before any views,Quarterly,Oct-Dec 2025,Sub-policy,Sensitive and Mature Themes - Animal Abuse,All,All,Market,Kenya,0.776
+Proactive removal rate,Quarterly,Oct-Dec 2025,Sub-policy,Sensitive and Mature Themes - Animal Abuse,All,All,Market,Kenya,0.997
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Sub-policy,Sensitive and Mature Themes - Animal Abuse,All,All,Market,Kenya,0.956
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Sub-policy,Sensitive and Mature Themes - Body Exposure and Sexualized Behaviors,All,All,Market,Kenya,0.95
+Proactive removal rate,Quarterly,Oct-Dec 2025,Sub-policy,Sensitive and Mature Themes - Body Exposure and Sexualized Behaviors,All,All,Market,Kenya,0.995
+Category share,Quarterly,Oct-Dec 2025,Sub-policy,Sensitive and Mature Themes - Body Exposure and Sexualized Behaviors,All,All,Market,Kenya,0.767
+Removal rate before any views,Quarterly,Oct-Dec 2025,Sub-policy,Sensitive and Mature Themes - Body Exposure and Sexualized Behaviors,All,All,Market,Kenya,0.835
+Category share,Quarterly,Oct-Dec 2025,Sub-policy,Sensitive and Mature Themes - Shocking and Graphic Content,All,All,Market,Kenya,0.139
+Proactive removal rate,Quarterly,Oct-Dec 2025,Sub-policy,Sensitive and Mature Themes - Shocking and Graphic Content,All,All,Market,Kenya,0.997
+Removal rate before any views,Quarterly,Oct-Dec 2025,Sub-policy,Sensitive and Mature Themes - Shocking and Graphic Content,All,All,Market,Kenya,0.851
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Sub-policy,Sensitive and Mature Themes - Shocking and Graphic Content,All,All,Market,Kenya,0.953
+Removal rate before any views,Quarterly,Oct-Dec 2025,Sub-policy,Youth Safety and Well-Being - Minimum Age Requirement,All,All,Market,Kenya,0.999
+Category share,Quarterly,Oct-Dec 2025,Sub-policy,Youth Safety and Well-Being - Minimum Age Requirement,All,All,Market,Kenya,0.421
+Proactive removal rate,Quarterly,Oct-Dec 2025,Sub-policy,Youth Safety and Well-Being - Minimum Age Requirement,All,All,Market,Kenya,0.999
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Sub-policy,Youth Safety and Well-Being - Minimum Age Requirement,All,All,Market,Kenya,0.999
+Removal rate within 24 hours,Quarterly,Oct-Dec 2025,Sub-policy,Youth Safety and Well-Being - Youth Sexual and Physical Abuse,All,All,Market,Kenya,0.965
+Proactive removal rate,Quarterly,Oct-Dec 2025,Sub-policy,Youth Safety and Well-Being - Youth Sexual and Physical Abuse,All,All,Market,Kenya,0.996
+Removal rate before any views,Quarterly,Oct-Dec 2025,Sub-policy,Youth Safety and Well-Being - Youth Sexual and Physical Abuse,All,All,Market,Kenya,0.885
+Category share,Quarterly,Oct-Dec 2025,Sub-policy,Youth Safety and Well-Being - Youth Sexual and Physical Abuse,All,All,Market,Kenya,0.579
