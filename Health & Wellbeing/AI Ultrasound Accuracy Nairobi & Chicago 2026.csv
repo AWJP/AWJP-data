@@ -1,0 +1,16 @@
+Source:,"JAMA Network Open, 2026",,
+Link:,https://pmc.ncbi.nlm.nih.gov/articles/PMC13352126/,,
+,,,
+"This dataset contains information on the performance of an AI-enabled ultrasound method for estimating gestational age among study participants in Nairobi, Kenya, and Chicago, United States, reported in 2026.",,,
+,,,
+Geography/Population,Indicator,Value,Unit
+Full cohort,Participants,"2,043",participants
+Nairobi,Participants in broader cohort,"1,035",participants
+Chicago,Participants in broader cohort,"1,008",participants
+Primary evaluation,Participants,385,participants
+Nairobi,Participants in primary evaluation,193,participants
+Chicago,Participants in primary evaluation,192,participants
+Overall,AI gestational-age mean absolute error,4.2,days
+Overall,Conventional clinical estimate mean absolute error,4.5,days
+Nairobi,AI gestational-age mean absolute error,4.3,days
+Chicago,AI gestational-age mean absolute error,4.1,days

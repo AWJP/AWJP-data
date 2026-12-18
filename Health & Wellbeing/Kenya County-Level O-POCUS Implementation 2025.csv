@@ -1,0 +1,15 @@
+Source:,"BMC Health Services Research, 2025",,,
+Link:,https://pmc.ncbi.nlm.nih.gov/articles/PMC12315356/,,,
+,,,,
+"This dataset contains information on the deployment and coverage of obstetric point-of-care ultrasound across eight counties in Kenya, including eligible health facilities, facilities using O-POCUS and ultrasound devices deployed.",,,,
+,,,,
+County,Eligible Level 2–4 facilities,Facilities using O-POCUS,Coverage (%),Devices deployed
+Baringo,299,17,5.7,46
+Kakamega,281,51,18.1,109
+Kilifi,150,14,9.3,40
+Kitui,308,23,7.5,63
+Nakuru,208,64,30.8,99
+Samburu,102,12,11.8,31
+Taita Taveta,71,15,21.1,33
+Turkana,203,28,13.8,46
+Total,"1,622",224,13.8,467

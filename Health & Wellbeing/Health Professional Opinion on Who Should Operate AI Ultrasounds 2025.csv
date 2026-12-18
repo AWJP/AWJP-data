@@ -1,0 +1,10 @@
+Source:,"BMC Health Services Research, 2025"
+Link:,https://pmc.ncbi.nlm.nih.gov/articles/PMC12229288/
+,
+"This dataset contains information on healthcare stakeholders’ preferences for which professional groups should operate AI-enabled obstetric ultrasound devices, based on a 2025 study.",
+,
+Provider,Percent
+Nurses and midwives,97.2
+Other doctors,55.6
+Obstetricians/gynaecologists,52.8
+Community health workers,27.8

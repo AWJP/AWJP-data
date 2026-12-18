@@ -1,0 +1,10 @@
+Source:,"BMC Health Services Research, 2025",
+Link:,https://pmc.ncbi.nlm.nih.gov/articles/PMC12229288/,
+,,
+"This dataset contains information on maternal health stakeholders’ perceptions of the potential benefits of conventional and AI-enabled obstetric ultrasound, based on a 2025 study in African Low and Middle Income Countries.",,
+,,
+Outcome,Conventional ultrasound,AI-enabled ultrasound
+ANC attendance,75,65
+Provider–patient trust,82.5,60
+Clinical decision confidence,85,70
+Appropriate referrals,85,72.5

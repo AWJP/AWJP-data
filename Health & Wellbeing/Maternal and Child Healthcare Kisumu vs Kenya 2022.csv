@@ -1,0 +1,20 @@
+Source:,Kenya Demographic and Health Surveys 2022,,
+Link:,https://www.dhsprogram.com/pubs/pdf/CR50/CR50.pdf,,
+,,,
+"This dataset contains information on maternal and child healthcare in Kisumu County and Kenya including antenatal care, skilled delivery, postnatal care and neonatal, infant and under-five mortality 2022.",,,
+,,,
+Location,Indicator,Value,Unit
+Kisumu County,Births delivered by skilled provider,98,%
+Kenya,Births delivered by skilled provider,89,%
+Kisumu County,Women with at least 4 ANC visits,63,%
+Kenya,Women with at least 4 ANC visits,66,%
+Kisumu County,Maternal postnatal check within 2 days,90,%
+Kenya,Maternal postnatal check within 2 days,78,%
+Kisumu County,Newborn postnatal check within 2 days,90,%
+Kenya,Newborn postnatal check within 2 days,83,%
+Kisumu County,Neonatal mortality rate,21,"deaths per 1,000 live births"
+Kenya,Neonatal mortality rate,21,"deaths per 1,000 live births"
+Kisumu County,Infant mortality rate,40,"deaths per 1,000 live births"
+Kenya,Infant mortality rate,32,"deaths per 1,000 live births"
+Kisumu County,Under-five mortality rate,45,"deaths per 1,000 live births"
+Kenya,Under-five mortality rate,41,"deaths per 1,000 live births"
